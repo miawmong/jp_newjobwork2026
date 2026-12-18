@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ระบบFoxproลงบิล (สร้างใหม่) — อ้างอิงได้เฉพาะ Shared ห้ามอ้างอิงกลุ่มอื่น -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\Shared\JobworkDispatch.Shared.csproj" />
+  </ItemGroup>
+</Project>

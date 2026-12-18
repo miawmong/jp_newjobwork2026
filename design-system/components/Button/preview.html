@@ -1,0 +1,11 @@
+<!-- @dsCard group="Actions" height=88 subtitle="primary · ghost · danger · success" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { return h('div', {style:{display:'flex',gap:8,flexWrap:'wrap'}}, h(U.Button,null,'โหลดข้อมูลใหม่'), h(U.Button,{variant:'ghost'},'พิมพ์'), h(U.Button,{variant:'danger'},'ไม่อนุมัติ'), h(U.Button,{variant:'success'},'อนุมัติ'), h(U.Button,{disabled:true},'กำลังโหลด…')); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

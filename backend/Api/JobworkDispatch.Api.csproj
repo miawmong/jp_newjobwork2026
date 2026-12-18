@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- API host เดียว (modular monolith) ประกอบ 3 กลุ่มเข้าด้วยกัน — ไม่มีธุรกิจในนี้ -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Shared\JobworkDispatch.Shared.csproj" />
+    <ProjectReference Include="..\Nj\JobworkDispatch.Nj.csproj" />
+    <ProjectReference Include="..\Jobwork\JobworkDispatch.Jobwork.csproj" />
+    <ProjectReference Include="..\InputBill\JobworkDispatch.InputBill.csproj" />
+  </ItemGroup>
+</Project>

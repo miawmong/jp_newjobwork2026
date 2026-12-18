@@ -1,0 +1,11 @@
+<!-- @dsCard group="Data" height=150 subtitle="KPI card · tones · late · selected" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}.jd-cards{margin:0}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { return h('div', {className:'jd-cards jd'}, h(U.StatCard,{label:'ออเดอร์เสี่ยง (แดง)',value:'38',sub:'เลยกำหนด 9 ใบ',tone:'red'}), h(U.StatCard,{label:'ตรวจก่อนอนุมัติ',value:'14',tone:'amber'}), h(U.StatCard,{label:'ส่งตรงเวลา 90 วัน',value:'92%',tone:'green',sub:'148 ใบ'}), h(U.StatCard,{label:'ค้างที่ช่างนานเกิน',value:'6',late:true,sub:'ต้องลงมือวันนี้'}), h(U.StatCard,{label:'ทั้งหมด',value:'412',selected:true,onClick:function(){}})); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

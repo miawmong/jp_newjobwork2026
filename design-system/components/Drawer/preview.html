@@ -1,0 +1,11 @@
+<!-- @dsCard group="Overlay" height=300 subtitle="right panel with title, ✕ and key/value body" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}body{padding:0}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { return h('div',{style:{height:260,display:'flex',justifyContent:'flex-end',background:'var(--bg)'}}, h(U.Drawer,{title:'A-0412/3 · ขั้นแต่ง',onClose:function(){}}, h('div',{className:'jd-kv jd'}, h('div',null,'ลูกค้า'),h('div',null,'ตัวอย่าง จำกัด'),h('div',null,'ขั้นที่แนะนำ'),h('div',null,'แต่ง (อัตโนมัติ)'),h('div',null,'วันนัดส่ง'),h('div',null,'24/12')))); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

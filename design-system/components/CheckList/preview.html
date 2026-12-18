@@ -1,0 +1,11 @@
+<!-- @dsCard group="Feedback" height=260 subtitle="red · amber · info · ok findings" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { return h(U.CheckList,{items:[{level:'red',title:'ค่าแรงรวมของ Lot เกินงบ JobCostPrice',detail:'ใช้ไป 4,820 จากงบ 4,500 บาท'},{level:'amber',title:'เปลี่ยนขั้นจากที่ระบบแนะนำ',detail:'ระบบแนะนำ “แต่ง” เลือก “ขัด” · เหตุผล: เร่งส่งลูกค้า'},{level:'info',title:'ไม่ใช่ช่างอันดับ 1',detail:'อันดับ 2 จาก 3'},{level:'ok',title:'ไซซ์รวมเท่าจำนวนจ่าย'}]}); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

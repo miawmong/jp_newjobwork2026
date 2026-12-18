@@ -1,0 +1,11 @@
+<!-- @dsCard group="Status" height=88 subtitle="neutral · red · amber · green · blue · yellow · info" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { return h('div', {style:{display:'flex',gap:8,flexWrap:'wrap'}}, h(U.Badge,null,'ปกติ'), h(U.Badge,{tone:'red'},'ช้า 78%'), h(U.Badge,{tone:'amber'},'ตรวจก่อนอนุมัติ'), h(U.Badge,{tone:'green'},'อนุมัติแล้ว'), h(U.Badge,{tone:'blue'},'ช่างอันดับ 1'), h(U.Badge,{tone:'yellow'},'ใกล้ครบกำหนด'), h(U.Badge,{tone:'info'},'ชุบ · ตัวเรือนสำเร็จ')); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

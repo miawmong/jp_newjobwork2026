@@ -1,0 +1,11 @@
+<!-- @dsCard group="Data" height=120 subtitle="six work-state segments + legend" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { return h(U.FlowBar,{segments:[{label:'รอเข้าขั้น',value:24,color:'seg-wait'},{label:'เปิดบิลรอตรวจออก',value:12,color:'seg-open'},{label:'ที่ช่างปกติ',value:58,color:'seg-work'},{label:'ที่ช่างนานเกิน',value:9,color:'seg-slow'},{label:'งานนอก',value:7,color:'seg-out'}]}); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

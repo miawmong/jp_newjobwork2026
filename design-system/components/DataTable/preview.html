@@ -1,0 +1,11 @@
+<!-- @dsCard group="Data" height=230 subtitle="sortable-looking list · numeric columns · selected row" -->
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><style>body{margin:0;padding:16px;background:var(--card);font-family:var(--font-sans);}</style></head>
+<body><div id="root"></div>
+<script>
+(function () {
+  var U = window.JobworkUI, h = window.React.createElement;
+  var node = (function () { var S = window.React.useState; function Demo(){ var s = S(1); return h(U.DataTable,{dense:false,selectedIndex:s[0],onRowClick:function(r,i){s[1](i);},columns:[{key:'lot',label:'LOT'},{key:'step',label:'ขั้นถัดไป'},{key:'qty',label:'จำนวน',num:true},{key:'pick',label:'ช่างอันดับ 1',render:function(v,r){return h('span',null,v,' ',h(U.Badge,{tone:r.tone},r.note));}}],rows:[{lot:'A-0412/3',step:'แต่ง',qty:'120',pick:'บ้านช่าง ก.',tone:'green',note:'ว่าง'},{lot:'A-0412/4',step:'ฝัง',qty:'80',pick:'บ้านช่าง ข.',tone:'amber',note:'ใกล้เต็ม'},{lot:'B-0977/1',step:'ชุบ',qty:'300',pick:'บ้านช่าง ค.',tone:'red',note:'ล็อกน้ำหนัก'}]}); } return h(Demo); })();
+  window.ReactDOM.createRoot(document.getElementById('root')).render(node);
+})();
+</script></body></html>

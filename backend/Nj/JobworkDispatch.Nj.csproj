@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ระบบจ่ายงานอัจฉริยะ: รวม Engine (กฎคิวงาน) และ Data ของ NJ — อ้างอิงได้เฉพาะ Shared ห้ามอ้างอิงกลุ่มอื่น -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\Shared\JobworkDispatch.Shared.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- SQL อ่านอย่างเดียวที่พอร์ตมาจาก DispatchBrain/sql (ระบบเดิม) — ฝังเป็นทรัพยากร -->
+    <EmbeddedResource Include="Sql\*.sql" />
+  </ItemGroup>
+</Project>

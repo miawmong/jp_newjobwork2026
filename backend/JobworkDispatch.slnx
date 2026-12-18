@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/host/">
+    <Project Path="Api/JobworkDispatch.Api.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="Shared/JobworkDispatch.Shared.csproj" />
+  </Folder>
+  <Folder Name="/groups/">
+    <Project Path="Nj/JobworkDispatch.Nj.csproj" />
+    <Project Path="Jobwork/JobworkDispatch.Jobwork.csproj" />
+    <Project Path="InputBill/JobworkDispatch.InputBill.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Tests/JobworkDispatch.Tests.csproj" />
+  </Folder>
+</Solution>
